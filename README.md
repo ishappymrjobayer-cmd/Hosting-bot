@@ -72,5 +72,5 @@ Render's free web service sleeps after about 15 minutes without visits.
 Please keep the credit and the updates-channel link inside the code. The bot checks its own configuration and will refuse to start if that part is removed or changed.
 
 ## 🙏 Credits
-Made by **ZERO CODE** — AI-built apps and games, no coding needed.
-📢 Telegram: [t.me/zerocodeyt](https://t.me/zerocodeyt)
+Made by **FTC SHAWON** — AI-built apps and games, no coding needed.
+📢 Telegram: [t.me/zerocodeyt](https://t.me/ftcshawonmod)

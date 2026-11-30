@@ -73,4 +73,4 @@ Please keep the credit and the updates-channel link inside the code. The bot che
 
 ## 🙏 Credits
 Made by **FTC SHAWON** — AI-built apps and games, no coding needed.
-📢 Telegram: [t.me/zerocodeyt](https://t.me/ftcshawonmod)
+📢 Telegram: [t.me/shawoxmodapp](https://t.me/ftcshawonmod)

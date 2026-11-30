@@ -62,9 +62,9 @@ def _load_env_file():
         print(f"Could not read .env: {e}")
 _load_env_file()
 
-TOKEN = os.environ.get('9274575503:AAHSy84I_t_lVcenMhBuLfO0D8FDRai9m1Y', '').strip()
+TOKEN = os.environ.get('BOT_TOKEN', '').strip()
 try:
-    ADMIN_ID = int(os.environ.get('7033132107', '').split(',')[0].strip())
+    ADMIN_ID = int(os.environ.get('ADMIN_ID', '').split(',')[0].strip())
 except ValueError:
     ADMIN_ID = 0
 if not TOKEN or not ADMIN_ID:

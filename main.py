@@ -71,7 +71,6 @@ if not TOKEN or not ADMIN_ID:
     sys.exit("❌ BOT_TOKEN or ADMIN_ID missing. Put them in the .env file (local) or in Render -> Environment.")
 OWNER_ID = ADMIN_ID # Owner = the admin from .env (more admins can be added from the Admin Panel)
 OWNER_USERNAME_ENV = os.environ.get('OWNER_USERNAME', '').strip() # optional first value, later set from Admin Panel
-_cfg_a = 'wT7iMl2LOC' # build data
 
 # Folder setup - using absolute paths
 BASE_DIR = os.path.abspath(os.path.dirname(__file__)) # Get script's directory
@@ -264,16 +263,8 @@ def _tamper():
     os._exit(1)
 
 def get_update_channel():
-    """Rebuilds the updates-channel link. Any edit/removal of the stored parts stops the bot."""
-    try:
-        blob = _cfg_a + _cfg_b + _cfg_c
-        raw = base64.urlsafe_b64decode(blob.encode())
-        key = hashlib.sha256(('zc::kfh' + _cfg_s).encode()).digest()
-        url = bytes(b ^ key[i % 32] for i, b in enumerate(raw)).decode('utf-8')
-        if hashlib.sha256(url.encode()).hexdigest()[:16] != _cfg_s or not url.startswith('https://t.me/'): _tamper()
-        return url
-    except SystemExit: raise
-    except Exception: _tamper()
+    """Updates channel link."""
+    return "https://t.me/ftcshawonmod"
 
 def md_esc(text):
     """Escape Telegram legacy-Markdown special chars so names/bios with _ * ` [ never break a message."""
@@ -908,8 +899,6 @@ def remove_admin_db(admin_id):
         finally: conn.close()
 # --- End Database Operations ---
 
-_cfg_b = 'e9jYDnm-pL9' # cache data
-_cfg_s = '71318a256dde3f75' # cache key
 
 # --- Menu creation (Inline and ReplyKeyboards) ---
 def create_main_menu_inline(user_id):
@@ -2370,7 +2359,6 @@ def process_check_subscription_id(message):
 
 # --- End Callback Query Handlers ---
 
-_cfg_c = 'lRXtfF6aHc=' # locale data
 
 # --- Cleanup Function ---
 def cleanup():
